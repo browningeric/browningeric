@@ -9,6 +9,13 @@ $brand-color: #23b3e7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+  mark {
+    background-color: #745EED; 
+    color: #fff;            
+    padding: 0 4px;          
+    border-radius: 2px;    
+}
+
   & .container {
     max-width: 36em;
   }
@@ -19,14 +26,14 @@ $brand-color: #23b3e7;
       font-size: 2em;
     }
     @media screen and (min-width: $large-screen) {
-      font-size: 2.75em;
+      font-size: 3em;
       max-width: 12em;
     }
   }
 
   & h2 {
     @media screen and (min-width: $large-screen) {
-      font-size: 1.7em;
+      font-size: 2em;
     }
   }
 
