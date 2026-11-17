@@ -1,18 +1,56 @@
 ---
-layout: refresh
-title: Hi, I'm Eric Browning
+title: Eric Browning
 ---
-
-<body class="public">
-  <div class="resume-button-container">
-    <!-- <a class="resume-button" href="{{base}}/assets/EricBrowning-Resume.pdf"><span>Download </span>Resume</a> -->
-  </div>
-  <div class="container">
-    <h2>👋<br>I'm Eric Browning, a product manager and leader building intuitive experiences for complex platforms.</h2>
-    <p>I've worked for >15 years in product and design launching MVPs, building teams, and supporting growth. Recently I've been focused on cybersecurity and developer experience.</p>
-    <p>I thrive working through ambiguity and limited information to solve problems in a cohesive and clear way.</p>
-    <p>Please reach out, I'd love to talk with you!</p>
-    <p class="contact-links"><a href="mailto:eric.browning@gmail.com">eric.browning@gmail.com</a><span class="divider">|</span><a href="tel:14193781267">419-378-1267</a></p>
-    <p class="previously">Currently <a href="https://www.shift5.io">Shift5</a> || Previously @ <a href="https://www.tanium.com">Tanium</a> | <a href="https://www.bloomfilter.ai">Bloomfilter AI</a> | <a href="https://www.coffeeandcode.com">Coffee and Code</a>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="theme-color" content="#151915">
+  <title>{{ page.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <span class="site-name">fiveoclockfriday.com</span>
+      <a class="contact" href="mailto:eric.browning@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="name">
+        <div class="intro">
+          <h1 id="name">Eric<br> Browning</h1>
+          <p class="headline">Product leadership for complex software.</p>
+        </div>
+        <img class="portrait" src="{{ '/assets/images/home-portrait.jpg' | relative_url }}" width="640" height="426" alt="Eric Browning">
+      </section>
+      <div class="details">
+        <section class="bio" aria-labelledby="about">
+          <h2 id="about">About</h2>
+          <p>I’ve spent more than 15 years launching products, building teams, and helping them grow. My recent work focuses on cybersecurity and developer experience.</p>
+        </section>
+        <section class="career" aria-labelledby="experience">
+          <h2 id="experience">Experience</h2>
+          <dl>
+            <div>
+              <dt>Currently</dt>
+              <dd><a href="https://www.shift5.io">Shift5</a></dd>
+            </div>
+            <div>
+              <dt>Previously</dt>
+              <dd><a href="https://www.tanium.com">Tanium</a>
+                <a href="https://www.bloomfilter.ai">Bloomfilter AI</a>
+                <a href="https://www.coffeeandcode.com">Coffee and Code</a></dd>
+            </div>
+          </dl>
+        </section>
+      </div>
+    </main>
+    <footer class="footer"><a href="tel:+14193781267">419-378-1267</a></footer>
   </div>
 </body>
+</html>
