@@ -66,6 +66,15 @@ body {
   font: 400 clamp(0.8rem, 1.3vw, 0.91rem)/1.5 var(--mono);
 }
 
+.contact a,
+.career dd a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-block: 0.5rem;
+}
+
 .contact a {
   white-space: nowrap;
   text-decoration: none;
@@ -81,6 +90,7 @@ body {
 .resume-button {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   gap: 0.55rem;
   padding: 0.58rem 0.84rem;
   border: 1px solid var(--rule);
