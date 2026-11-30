@@ -215,10 +215,7 @@ dd a:hover { color: var(--accent); }
 }
 
 @media (max-width: 29rem) {
-  .bio > div { display: contents; }
-  .bio h2 { grid-column: 2; grid-row: 1; align-self: center; margin: 0; }
-  .bio p { grid-column: 1 / -1; grid-row: 2; }
-  .bio .portrait { grid-column: 1; grid-row: 1; }
+  .bio { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 23rem) {
