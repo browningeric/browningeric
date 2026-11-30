@@ -51,26 +51,34 @@ body {
 .masthead {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
+  flex-wrap: wrap;
   gap: 0.65rem 1.1rem;
   padding: 0 0.15rem 1.3rem;
 }
 
-.site-name {
+.contact {
   display: flex;
   align-items: center;
-  gap: 0.65em;
-  font: 500 clamp(0.7rem, 1.3vw, 0.91rem)/1.4 var(--mono);
+  flex-wrap: wrap;
+  gap: 0.4rem 0.65rem;
+  color: var(--muted);
+  font: 400 clamp(0.8rem, 1.3vw, 0.91rem)/1.5 var(--mono);
 }
 
-.site-name::before {
-  width: 0.53rem;
-  height: 0.53rem;
-  background: var(--accent);
-  content: "";
+.contact a {
+  white-space: nowrap;
+  text-decoration: none;
 }
 
-.contact {
+.contact a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.contact-divider { color: #71816a; }
+
+.resume-button {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
@@ -84,7 +92,7 @@ body {
   white-space: nowrap;
 }
 
-.contact:hover {
+.resume-button:hover {
   border-color: var(--accent);
   background: var(--accent);
   color: var(--paper);
@@ -94,7 +102,7 @@ body {
   position: relative;
   isolation: isolate;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
   align-items: end;
   gap: 1rem;
   min-height: clamp(26rem, 40vw, 34rem);
@@ -115,11 +123,11 @@ body {
 }
 
 h1 {
-  margin: 0 0 1.2rem -0.065em;
+  margin: 0 0 1.35rem -0.035em;
   font-size: clamp(3.15rem, 10.2vw, 9rem);
   font-weight: 700;
-  letter-spacing: -0.094em;
-  line-height: 0.86;
+  letter-spacing: -0.025em;
+  line-height: 0.98;
 }
 
 .headline {
@@ -130,7 +138,7 @@ h1 {
 }
 
 .portrait {
-  width: clamp(4rem, 9vw, 6.3rem);
+  width: clamp(3.5rem, 6vw, 4.25rem);
   height: auto;
   border: 1px solid #a2b679;
   border-radius: 0.8rem;
@@ -157,6 +165,13 @@ h2 {
   font-weight: 620;
 }
 
+.bio {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 1.15rem;
+}
+
 .bio p {
   max-width: 43ch;
   color: var(--muted);
@@ -181,21 +196,21 @@ dd {
   line-height: 1.4;
 }
 
-dd a:hover, .footer a:hover { color: var(--accent); }
-
-.footer {
-  padding: 1.1rem 0.2rem 0;
-  color: var(--muted);
-  font: 400 0.85rem/1.5 var(--mono);
-}
+dd a:hover { color: var(--accent); }
 
 @media (max-width: 43rem) {
+  .masthead { justify-content: flex-start; }
   .hero { min-height: auto; }
-  .intro { grid-column: 1 / -1; padding-top: 2.25rem; }
-  .portrait { grid-column: 2; }
+  .intro { padding-block: 2.25rem; }
   .details { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 23rem) {
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .contact-divider { display: none; }
+  .bio { gap: 0.85rem; }
   .career dl div { grid-template-columns: minmax(0, 1fr); }
 }

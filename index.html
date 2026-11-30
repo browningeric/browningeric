@@ -17,8 +17,12 @@ title: Eric Browning
 <body>
   <div class="page">
     <header class="masthead">
-      <span class="site-name">fiveoclockfriday.com</span>
-      <a class="contact" href="mailto:eric.browning@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+      <address class="contact">
+        <a href="mailto:eric.browning@gmail.com">eric.browning@gmail.com</a>
+        <span class="contact-divider" aria-hidden="true">|</span>
+        <a href="tel:+14193781267">419-378-1267</a>
+      </address>
+      <a class="resume-button" href="{{ '/assets/EricBrowning-Resume.pdf' | relative_url }}" download>Download résumé <span aria-hidden="true">↓</span></a>
     </header>
     <main>
       <section class="hero" aria-labelledby="name">
@@ -26,12 +30,14 @@ title: Eric Browning
           <h1 id="name">Eric<br> Browning</h1>
           <p class="headline">Product leadership for complex software.</p>
         </div>
-        <img class="portrait" src="{{ '/assets/images/home-portrait.jpg' | relative_url }}" width="640" height="426" alt="Eric Browning">
       </section>
       <div class="details">
         <section class="bio" aria-labelledby="about">
-          <h2 id="about">About</h2>
-          <p>I’ve spent more than 15 years launching products, building teams, and helping them grow. My recent work focuses on cybersecurity and developer experience.</p>
+          <img class="portrait" src="{{ '/assets/images/home-portrait.jpg' | relative_url }}" width="640" height="426" alt="Eric Browning">
+          <div>
+            <h2 id="about">About</h2>
+            <p>I’ve spent more than 15 years launching products, building teams, and helping them grow. My recent work focuses on cybersecurity and developer experience.</p>
+          </div>
         </section>
         <section class="career" aria-labelledby="experience">
           <h2 id="experience">Experience</h2>
@@ -50,7 +56,6 @@ title: Eric Browning
         </section>
       </div>
     </main>
-    <footer class="footer"><a href="tel:+14193781267">419-378-1267</a></footer>
   </div>
 </body>
 </html>
