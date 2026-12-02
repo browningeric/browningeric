@@ -1,5 +1,7 @@
 ---
 layout: portfolio
+noindex: true
+sitemap: false
 title: Hi Headway team | Eric Browning
 headline: "👋 Headway team! I'm Eric Browning"
 intro: >

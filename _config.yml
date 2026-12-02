@@ -11,7 +11,7 @@ exclude:
 
 defaults:
   - scope:
-      path: for/
+      path: for
     values:
       noindex: true
       sitemap: false
