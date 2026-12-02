@@ -8,3 +8,10 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - readme.md
+
+defaults:
+  - scope:
+      path: for/
+    values:
+      noindex: true
+      sitemap: false

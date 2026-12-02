@@ -1,24 +1,22 @@
 ---
-layout: default
+layout: null
+permalink: /404.html
+sitemap: false
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url={{ '/' | relative_url | escape }}">
+    <title>Returning home | Eric Browning</title>
+    <script>
+      window.location.replace({{ '/' | relative_url | jsonify }});
+    </script>
+  </head>
+  <body>
+    <p>Taking you to the <a href="{{ '/' | relative_url | escape }}">homepage</a>…</p>
+  </body>
+</html>

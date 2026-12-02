@@ -73,3 +73,20 @@
   margin-top: .25em;
   max-width: 14px;
 }
+
+.portfolio .nav-link-container {
+  .nav-link {
+    box-sizing: border-box;
+    min-width: 0;
+
+    &:focus,
+    &:hover {
+      background: $portfolio-link-highlight;
+      color: $portfolio-link-highlight-text;
+
+      .nav-link-icon {
+        filter: brightness(0.2);
+      }
+    }
+  }
+}

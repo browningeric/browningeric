@@ -1,0 +1,94 @@
+---
+layout: refresh
+---
+
+{% assign contact_links = page.contact_links | default: site.data.portfolio.contact_links %}
+{% assign bring = page.bring | default: site.data.portfolio.bring %}
+{% assign skill_groups = page.skill_groups | default: site.data.portfolio.skill_groups %}
+{% assign work_intro = page.work_intro | default: site.data.portfolio.work_intro %}
+{% assign about = page.about | default: site.data.portfolio.about %}
+
+<body class="samples portfolio">
+  <header class="introduction angle--bottom-right">
+    {% if page.resume_url %}
+    <div class="resume-button-container">
+      <a class="resume-button" href="{{ page.resume_url | relative_url | escape }}" download>Download résumé (PDF)</a>
+    </div>
+    {% endif %}
+    <div class="container">
+      <h1>{{ page.headline | default: page.title | escape }}</h1>
+      {% if page.intro %}
+      <div class="portfolio-intro">
+        {{ page.intro | markdownify }}
+      </div>
+      {% endif %}
+      <p class="contact-links">
+        {% for contact in contact_links %}
+          {% unless forloop.first %}<span class="divider" aria-hidden="true">|</span>{% endunless %}
+          <a href="{{ contact.url | escape }}">{{ contact.label | escape }}</a>
+        {% endfor %}
+      </p>
+    </div>
+  </header>
+  <div class="introduction-border angle--bottom-right" aria-hidden="true"></div>
+
+  <div class="container hide-mobile">
+    <nav class="nav-link-container" aria-label="Portfolio sections">
+      <a class="nav-link" data-scroll href="#skills">Skills/Tools <img class="nav-link-icon" src="{{ '/assets/images/chevron-down.svg' | relative_url }}" alt=""></a>
+      <a class="nav-link" data-scroll href="#work">Sample Work <img class="nav-link-icon" src="{{ '/assets/images/chevron-down.svg' | relative_url }}" alt=""></a>
+      <a class="nav-link" data-scroll href="#about">About Me <img class="nav-link-icon" src="{{ '/assets/images/chevron-down.svg' | relative_url }}" alt=""></a>
+    </nav>
+  </div>
+
+  <main>
+    <div class="container">
+      <section class="skills-header" id="skills">
+        <p class="subhead">What I Bring to the Table</p>
+        <h2>{{ bring.title | escape }}</h2>
+        <div class="description">{{ bring.text | markdownify }}</div>
+      </section>
+      <div class="skills-container">
+        {% assign skill_styles = 'ux,technical,leadership' | split: ',' %}
+        {% for group in skill_groups %}
+          {% assign style = skill_styles[forloop.index0] %}
+          <div class="skills-list">
+            <h3 class="skills-subhead skills-subhead--{{ style }}">{{ group.title | escape }}</h3>
+            <ul class="{{ style }}-list">
+              {% for item in group.items %}<li>{{ item | escape }}</li>{% endfor %}
+            </ul>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <section class="portfolio-work" id="work">
+      <header class="work-header">
+        <div class="container">
+          <p class="subhead">Work Samples</p>
+          <h2>{{ work_intro.title | escape }}</h2>
+          <div class="description">{{ work_intro.text | markdownify }}</div>
+        </div>
+      </header>
+      {% for id in page.case_studies %}
+        {% assign study = site.data.case_studies[id] %}
+        {% if study %}
+          <article class="work-sample work-sample--{{ study.style | default: 'plain' | escape }}">
+            <a href="{{ study.url | relative_url | escape }}?portfolio={{ page.url | relative_url | url_encode }}">
+              <div class="container container--limited">
+                <p class="work-sample-label">Case Study: {{ study.label | escape }}</p>
+                <h3>{{ study.title | escape }}</h3>
+              </div>
+            </a>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </section>
+
+    <div class="container">
+      <section class="about-me" id="about">
+        <h2>About Me</h2>
+        {{ about | markdownify }}
+      </section>
+    </div>
+  </main>
+</body>

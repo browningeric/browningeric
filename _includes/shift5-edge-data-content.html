@@ -1,0 +1,84 @@
+<!-- Draft source: edge-data-product.pdf, slides 1–5. Quantitative outcomes and delivery dates were not supplied. -->
+<header class="hero-shift5-edge-data">
+  <div class="container">
+    <h1 class="head">Shift5 Edge Data</h1>
+    <h2 class="subhead">Making vehicle data useful in the field</h2>
+  </div>
+  <a href="{{ '/assets/images/shift5-edge-data/hero.jpg' | relative_url }}">
+    <img src="{{ '/assets/images/shift5-edge-data/hero.jpg' | relative_url }}" alt="Shift5 Mission Report showing route playback and alerts alongside satellite visibility and signal quality charts.">
+  </a>
+</header>
+
+<section>
+  <div class="container container--limited">
+    <h2>How could we turn rich vehicle data into operational insight?</h2>
+    <p>Deployed users had access to rich data from vehicle buses, sensors, and radio-frequency sources. Each hour of operation could generate multiple gigabytes of data. Moving, ingesting, and processing it required significant compute and bandwidth, and could take hours or days.</p>
+    <p>That workflow supported forensic, post-mission analysis. Users in the field also needed timely information they could act on during operations.</p>
+    <div class="space-top">
+      <b>My role</b>
+      <ul class="role-list">
+        <li>discovery</li>
+        <li>product strategy</li>
+        <li>requirements</li>
+        <li>prioritization</li>
+        <li>cross-functional engineering alignment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container container--limited">
+    <h2>A parallel pipeline for field use</h2>
+    <p>We introduced a parallel “Snapshots” pipeline: a curated subset of the vehicle data, captured at a lower sampling rate. A lightweight interface could use that data on a disconnected laptop in the field.</p>
+    <p>The existing full-fidelity pipeline continued to support deeper analysis through on-premises or cloud infrastructure. Snapshots added a path focused on immediate operational visibility.</p>
+    <p>We validated the resource impact on the vehicle-side capture hardware as part of the approach. Product decisions had to account for the systems collecting the data as well as the people using it.</p>
+  </div>
+  <figure class="container">
+    <a href="{{ '/assets/images/shift5-edge-data/snapshots-pipeline.png' | relative_url }}">
+      <img src="{{ '/assets/images/shift5-edge-data/snapshots-pipeline.png' | relative_url }}" alt="Vehicle data branches into the existing full-fidelity analysis pipeline and a lower-sampling-rate Snapshots pipeline feeding a disconnected laptop UI." loading="lazy">
+    </a>
+    <figcaption>The Snapshots pipeline added a lightweight route from vehicle data to field use.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="container container--limited">
+    <h2>Defining V1 under technical uncertainty</h2>
+    <p>The first version focused on giving users a useful operational view while leaving room to adapt as technical constraints became clearer.</p>
+    <ul>
+      <li><b>Prioritize operational visibility.</b> Immediate access to useful data took priority over deeper analysis in V1.</li>
+      <li><b>Keep mapping focused.</b> Simple route and event mapping gave users a way to inspect activity while keeping the mapping scope manageable.</li>
+      <li><b>Leave transfer assumptions open.</b> We scoped V1 without assuming a specific transfer method or available bandwidth.</li>
+      <li><b>Preserve architectural flexibility.</b> Where constraints were still unknown, the architecture needed to accommodate what we learned.</li>
+    </ul>
+  </div>
+  <figure class="container">
+    <a href="{{ '/assets/images/shift5-edge-data/mission-report.jpg' | relative_url }}">
+      <img src="{{ '/assets/images/shift5-edge-data/mission-report.jpg' | relative_url }}" alt="Shift5 Mission Report interface with vehicle and time filters, a route map, event markers, a playback timeline, and alerts." loading="lazy">
+    </a>
+    <figcaption>Sanitized V1 Mission Report, showing route and event mapping.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="container container--limited">
+    <h2>What deployment taught us</h2>
+    <h3>Integration became the most valuable path</h3>
+    <p>Light triage in the interface remained useful. Field use showed that getting this novel data into users’ existing mapping and operational tools quickly unlocked the most value. Export and integration became central to the product’s value.</p>
+
+    <h3>Requests needed validation through actual use</h3>
+    <p>Early customers and subject-matter experts requested a Notes feature. After deployment, real-world use showed little demand for it. The experience reinforced the importance of checking requested capabilities against observed usage.</p>
+
+    <h3>A platform had to accommodate different missions</h3>
+    <p>Field use helped distinguish reusable platform capabilities from program-specific needs. What mattered for a helicopter or aircraft could be very different from what mattered for a ground vehicle.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container container--limited">
+    <h2>From concept to active deployment</h2>
+    <p>The product progressed from concept through prototype to active deployment across multiple Department of Defense program groups. It expanded the platform’s usefulness into operational workflows in the field.</p>
+    <p>The work spanned product, data engineering, software, and hardware. My strongest lesson was that successful productization depended on matching user needs to system constraints. Deployment feedback then helped clarify where continued product investment would deliver value.</p>
+  </div>
+</section>

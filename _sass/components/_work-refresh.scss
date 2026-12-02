@@ -3,6 +3,10 @@
   display: flex;
 }
 
+.portfolio-work {
+  padding: 0;
+}
+
 .work-intro {
   margin: 3em auto;
   max-width: 30em;
@@ -51,7 +55,8 @@
     line-height: 1.3;
   }
 
-  h4 {
+  h4,
+  .work-sample-label {
     font-family: 'Public Sans';
     font-size: 90%;
     font-weight: normal;
@@ -76,6 +81,17 @@
       vertical-align: baseline;
     }
   }
+}
+
+.work-sample--plain {
+  background-color: #222;
+}
+
+.work-sample--shift5-edge-data {
+  background-color: #222;
+  background-image: url($baseurl + '/assets/images/callout-bg-s5.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .work-sample--craftycloud {

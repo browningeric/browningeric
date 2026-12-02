@@ -1,0 +1,44 @@
+contact_links:
+  - label: eric.browning@gmail.com
+    url: mailto:eric.browning@gmail.com
+  - label: 419-378-1267
+    url: tel:+14193781267
+
+bring:
+  title: Product leadership grounded in UX and technical depth
+  text: |
+    I bring 15 years across UX, product design, and product management, launching MVPs, building teams, and simplifying complex enterprise products.
+
+    Recently I've focused on cybersecurity and data platforms, from early discovery through delivery.
+
+skill_groups:
+  - title: Product
+    items:
+      - Product Strategy
+      - Discovery & Research
+      - Prioritization
+      - Roadmaps
+      - 0→1 Development
+  - title: Technical
+    items:
+      - Enterprise Platforms
+      - Data Products
+      - Cybersecurity
+      - AI & Agentic Workflows
+  - title: Leadership
+    items:
+      - Cross-team Alignment
+      - Stakeholder Management
+      - Team Leadership
+      - Mentoring & Feedback
+
+work_intro:
+  title: From discovery to delivery and beyond
+  text: >
+    Turning customer needs and technical constraints into
+    focused products from end-to-end.
+
+about: >
+  Outside of work you can find me spending time with my lovely wife, our two kids,
+  and our pets. If there's any time left I'm usually biking, building and playing
+  guitars or geeking out about coffee.

@@ -51,6 +51,12 @@
   }
 }
 
+@media screen and (min-width: $large-screen) {
+  .portfolio .skills-header .description {
+    max-width: 30.8em;
+  }
+}
+
 .skills-subhead {
   color: #7ed321;
   font-size: 85%;
@@ -59,7 +65,8 @@
   text-transform: uppercase;
 }
 
-.skills-subhead--team {
+.skills-subhead--team,
+.skills-subhead--ux {
   color: #1472ce;
 }
 

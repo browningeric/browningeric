@@ -1,0 +1,53 @@
+shift5-edge-data:
+  label: Shift5
+  title: Making complex vehicle data useful for operational decisions
+  url: /case-studies/shift5-edge-data.html
+  style: shift5-edge-data
+
+tanium-patch-deploy:
+  label: Tanium
+  title: Building operator confidence in enterprise patching
+  url: /case-studies/samples/tan-patchanddeploy.html
+  style: tanium-patchanddeploy
+
+bloomfilter:
+  label: Bloomfilter
+  title: Connecting engineering activity to business priorities and spend
+  url: /case-studies/samples/bfilter.html
+  style: bfilter
+
+tanium-navigation:
+  label: Tanium
+  title: Evolving an enterprise platform while managing customer disruption
+  url: /case-studies/samples/tan-navigation.html
+  style: tanium-nav
+
+tanium-activity:
+  label: Tanium
+  title: Helping IT teams identify when to investigate
+  url: /case-studies/samples/tan-activity.html
+  style: tanium-activity
+
+peak-telematics:
+  label: Peak Telematics
+  title: Connected car tech for insurance companies of all sizes
+  url: /case-studies/samples/peak-telematics.html
+  style: peak
+
+hearthstone:
+  label: Hearthstone Alzheimer Care
+  title: Empowering activities for caregivers
+  url: /case-studies/samples/hearthstone.html
+  style: hearthstone
+
+craftycloud:
+  label: CraftyCloud
+  title: Making life easier for craft fair organizers
+  url: /case-studies/samples/craftycloud.html
+  style: craftycloud
+
+polar-puzzles:
+  label: Polar Puzzles
+  title: Art directing a game for all ages
+  url: /case-studies/polar-puzzles.html
+  style: polar-puzzles

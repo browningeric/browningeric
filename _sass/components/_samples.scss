@@ -1,4 +1,4 @@
-$brand-color: #57DFDC;
+$brand-color: $portfolio-link-highlight;
 
 .samples{
   & .contact-links {
@@ -10,7 +10,7 @@ $brand-color: #57DFDC;
     &:focus,
     &:hover {
       background: $brand-color;
-      color: #333;
+      color: $portfolio-link-highlight-text;
     }
   }
 
@@ -38,6 +38,10 @@ $brand-color: #57DFDC;
       z-index: -1;
     }
 
+  &.portfolio .introduction-border {
+    background-color: #e6e6fc;
+  }
+
 
   & .introduction h1 {
     font-size: 1.85em;
@@ -48,6 +52,11 @@ $brand-color: #57DFDC;
     @media screen and (min-width: $large-screen) {
       font-size: 2.75em;
     }
+  }
+
+  &.portfolio .introduction h1 {
+    font-weight: 700;
+    max-width: none;
   }
 
   & .introduction h2 {
