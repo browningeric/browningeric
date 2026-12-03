@@ -47,6 +47,14 @@ $brand-color: #57DFDC;
     color: #fff;
     padding: 1rem 0 calc(9vw + 1.25rem);
 
+    &.introduction--no-resume {
+      padding-top: 3rem;
+
+      @media screen and (min-width: $large-screen) {
+        padding-top: 4rem;
+      }
+    }
+
     .container {
       padding-top: 0;
       padding-bottom: 0;

@@ -7,7 +7,7 @@ layout: refresh
 {% assign about = page.about | default: site.data.portfolio.about %}
 
 <body class="samples portfolio">
-  <header class="introduction angle--bottom-right">
+  <header class="introduction angle--bottom-right{% unless page.resume_url %} introduction--no-resume{% endunless %}">
     {% if page.resume_url %}
     <div class="resume-button-container">
       <a class="resume-button" href="{{ page.resume_url | relative_url | escape }}" download>Resume (PDF)</a>
