@@ -75,9 +75,36 @@
 }
 
 .portfolio .nav-link-container {
+  display: flex;
+  position: absolute;
+  left: 50%;
+  // The 9vw header slope reaches its midpoint 4.5vw above the bottom;
+  // the lavender accent extends another 50px below the header.
+  top: calc(-50px - 4.5vw);
+  transform: translate(-50%, -50%);
+  margin: 0;
+  max-width: 16rem;
+  width: calc(100% - 4rem);
+
+  @media screen and (min-width: $middle-screen) {
+    max-width: 32rem;
+    width: calc(100% - 6rem);
+  }
+
   .nav-link {
     box-sizing: border-box;
+    flex-basis: 50%;
+    font-size: 1rem;
     min-width: 0;
+    padding: .5rem 1rem;
+
+    &:first-child {
+      border-radius: 8px;
+
+      @media screen and (min-width: $middle-screen) {
+        border-radius: 8px 0 0 8px;
+      }
+    }
 
     &:focus,
     &:hover {
@@ -88,5 +115,25 @@
         filter: brightness(0.2);
       }
     }
+
+    &:focus-visible {
+      outline: 3px solid $portfolio-hero-background;
+      outline-offset: 3px;
+    }
   }
+
+  .nav-link--about {
+    display: none;
+
+    @media screen and (min-width: $middle-screen) {
+      display: flex;
+    }
+  }
+}
+
+.portfolio-navigation {
+  position: relative;
+  height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
 }

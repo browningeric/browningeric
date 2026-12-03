@@ -51,14 +51,13 @@ Portfolio pages under `for/` appear only where explicitly linked. They get
 the URL can still open a published page. For a general portfolio, use the same
 layout in `work/index.md`; the `for/` defaults do not apply there.
 
-Contact links, the “What I Bring to the Table” section, skills blocks, work-samples
-intro, and About Me use shared defaults in
+Contact links, the background introduction, and About Me use shared defaults in
 [`_data/portfolio.yml`](_data/portfolio.yml). Edit that file to update the shared
 content for all new portfolio pages. The original `/blast-off` page has its own copy.
 
 To customize these sections for one employer, add any of the following fields
 to that page's front matter. Copy the complete section object or list you want
-to change from the defaults file. `bring.text`, `work_intro.text`, and `about`
+to change from the defaults file. `bring.text` and `about`
 support Markdown.
 
 ```yaml
@@ -68,18 +67,14 @@ contact_links:
 bring:
   title: Your heading
   text: Your introduction to what you bring.
-skill_groups:
-  - title: Your skill group
-    items:
-      - Your first skill
-      - Your second skill
-work_intro:
-  title: Your heading
-  text: A short introduction to your work samples.
 about: A little about you outside work.
 ```
 
-The section navigation links to skills, work, and About Me automatically.
+The desktop section navigation links to Selected Work and About Me. Mobile keeps
+one centered Selected Work button in the same position below the hero. The résumé
+download sits at the top right on all screen sizes. The layout reuses the
+Apollo palette without company artwork, then presents the background introduction,
+Selected Work heading and cards, and About Me. Skills lists remain on legacy portfolio pages only.
 
 The cards link to existing case studies with a `portfolio` query parameter that
 identifies the landing page. A shared script makes the case study's Back/Home

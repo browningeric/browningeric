@@ -1,4 +1,4 @@
-$brand-color: $portfolio-link-highlight;
+$brand-color: #57DFDC;
 
 .samples{
   & .contact-links {
@@ -10,7 +10,7 @@ $brand-color: $portfolio-link-highlight;
     &:focus,
     &:hover {
       background: $brand-color;
-      color: $portfolio-link-highlight-text;
+      color: #333;
     }
   }
 
@@ -39,7 +39,77 @@ $brand-color: $portfolio-link-highlight;
     }
 
   &.portfolio .introduction-border {
-    background-color: #e6e6fc;
+    background-color: $portfolio-hero-transition;
+  }
+
+  &.portfolio .introduction {
+    background: $portfolio-hero-background;
+    color: #fff;
+    padding: 1rem 0 calc(9vw + 1.25rem);
+
+    .container {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0 .75rem;
+      margin: .5rem -.4em .75rem;
+
+      a {
+        align-items: center;
+        box-sizing: border-box;
+        display: inline-flex;
+        min-height: 44px;
+        padding: .25em .4em;
+
+        &:focus,
+        &:hover {
+          background: $portfolio-link-highlight;
+          color: $portfolio-link-highlight-text;
+        }
+      }
+
+      .divider { margin: 0; }
+    }
+
+    .resume-button-container {
+      margin: 0 2rem 1.25rem;
+
+      @media screen and (min-width: $middle-screen) {
+        margin-right: 3rem;
+        margin-left: 3rem;
+      }
+    }
+
+    .resume-button {
+      align-items: center;
+      background: rgba(#fff,.4);
+      border-radius: 999px;
+      box-sizing: border-box;
+      color: #000;
+      display: inline-flex;
+      font-size: .875rem;
+      font-weight: 500;
+      min-height: 44px;
+      opacity: .75;
+      padding: .5rem 1.25rem;
+
+      &:focus,
+      &:hover {
+        background: $portfolio-link-highlight;
+        color: $portfolio-link-highlight-text;
+        opacity: 1;
+      }
+    }
+
+    a:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+    }
   }
 
 

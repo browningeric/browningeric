@@ -29,3 +29,18 @@
   }
 
 }
+
+.portfolio-work .work-header {
+  padding: clamp(1.5rem, 3vw, 2.25rem) 0;
+
+  .container {
+    max-width: 40em;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .subhead {
+    font-size: .9em;
+    margin-bottom: 0;
+  }
+}

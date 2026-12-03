@@ -105,3 +105,21 @@ section {
     width: 80%;
   }
 }
+
+.portfolio-summary {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  text-align: center;
+
+  h2 {
+    font-size: clamp(1.5rem, 3vw, 2.6rem);
+    line-height: 1.25;
+  }
+
+  .description {
+    margin: 0 auto;
+    max-width: 40em;
+
+    p:last-child { margin-bottom: 0; }
+  }
+}
